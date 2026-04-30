@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (optional, but good to keep code and data separate)
+# *.csv
+# *.zip
+
+# Large Models (GitHub soft limit is 100MB)
+# week_1/movie_rating_model.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
